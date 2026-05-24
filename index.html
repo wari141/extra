@@ -8,11 +8,15 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body>
+<p id="sat"></p>
+
 <h4 class="b">welcome to java </h4>
 <p id="demo"></p>
+<p id="speedup"></p>
 <button onclick="window.print()">Try it</button>
 <!-- use  inner HTML  when ou want to change a htm element and innerText when you want to change a plain text-->
 <p id="wrap"></p>
+<h2 id="serf"></h2>
 <script  >
   document.getElementById("wrap").innerText = "Hello World"; // inner text
   document.getElementById("demo").innerHTML = "Hello World";
@@ -20,6 +24,20 @@
   let X= 10;
   let Y= 10;
   console.log(X +Y);
+  let lastName = "Java Boilerplate";
+  document.getElementById("speedup").innerText = lastName;
+  let m, n,p;
+  m =67;
+  n = 78;//statements
+  p = m+n ;
+  document.getElementById("serf").innerText = p;
+  let person = "john", carName= "volvo", gene = male;
+
+  document.getElementById("sat").innerText = gene;
+  const cars = [ "saab", "bmw", "benz"] //arrays
+  cars[2] = "audi";//changing an element
+  cars.push("convertible");//adding an element
+  const car = {type:"fiat", model: "500", price: 5005890};//object
 </script>
 </body>
 </html>
